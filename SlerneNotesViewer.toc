@@ -1,8 +1,8 @@
-## Interface: 120100, 120105
+## Interface: 120105, 120107
 ## Title: Slerne Notes Viewer
 ## Notes: View exported raid assignments sent from Slerne Notes
 ## Author: Slerne
-## Version: 1.2.1
+## Version: 1.3.0
 ## X-License: MIT
 ## X-Credits: Custom art by Tado (instagram.com/tadogram). Secret easter egg art by Taco.
 ## IconTexture: Interface\AddOns\SlerneNotesViewer\img\theme\LogoMinimap
@@ -19,4 +19,5 @@ ui\Main.lua
 ui\Renderer.lua
 ui\Drawing.lua
 modules\Loot.lua
+modules\Reminders.lua
 ui\Minimap.lua

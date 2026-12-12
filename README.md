@@ -27,6 +27,7 @@ own name highlighted.
 - Press **C** on a Text Block to open its text ready to copy with Ctrl+C.
 - Click an animated Flipbook module to pause or resume it.
 - Archive canvases you are done with. They move into an Archive folder in the canvas dropdown.
+- When your raid leader sends TimelineReminders reminders from Slerne Notes, a popup asks whether to load them into your TimelineReminders Default profile for that fight. Settings has an option to always accept them from your raid leader and assistants.
 
 ## Custom art
 

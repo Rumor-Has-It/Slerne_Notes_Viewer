@@ -308,8 +308,37 @@ mmCheck:SetScript("OnClick", function(self)
     if SlerneNotesViewer.SetMinimapHidden then SlerneNotesViewer.SetMinimapHidden(self:GetChecked()) end
 end)
 
+local trPanel = CreateFrame("Frame", nil, settingsTab, "BackdropTemplate")
+trPanel:SetSize(300, 220)
+trPanel:SetPoint("TOPLEFT", mmPanel, "TOPRIGHT", 20, 0)
+SlerneNotesViewer.Skin.Panel(trPanel)
+
+local trTitle = trPanel:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
+trTitle:SetPoint("TOP", 0, -14); trTitle:SetText("Timeline Reminders")
+SlerneNotesViewer.Skin.Title(trTitle)
+
+local trCheck = CreateFrame("CheckButton", nil, trPanel, "UICheckButtonTemplate")
+trCheck:SetSize(24, 24)
+trCheck:SetPoint("TOPLEFT", 24, -56)
+if trCheck.GetCheckedTexture then SlerneNotesViewer.Skin.TintTexture(trCheck:GetCheckedTexture()) end
+local trCheckLbl = trCheck:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+trCheckLbl:SetPoint("TOPLEFT", trCheck, "TOPRIGHT", 4, -4)
+trCheckLbl:SetWidth(230); trCheckLbl:SetJustifyH("LEFT")
+trCheckLbl:SetText("Always accept from my raid leader and assistants")
+trCheckLbl:SetTextColor(1, 1, 1)
+trCheck:SetScript("OnClick", function(self)
+    if SlerneNotesViewer.SetTRAutoAccept then SlerneNotesViewer.SetTRAutoAccept(self:GetChecked()) end
+end)
+
+local trNote = trPanel:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+trNote:SetPoint("TOPLEFT", 28, -104)
+trNote:SetWidth(250); trNote:SetJustifyH("LEFT")
+trNote:SetText("When this is off, you're asked before reminders sent from Slerne Notes go into your TimelineReminders.")
+trNote:SetTextColor(0.8, 0.8, 0.8)
+
 local function RefreshSettingsControls()
     if SlerneNotesViewer.IsMinimapHidden then mmCheck:SetChecked(SlerneNotesViewer.IsMinimapHidden()) end
+    if SlerneNotesViewer.GetTRAutoAccept then trCheck:SetChecked(SlerneNotesViewer.GetTRAutoAccept()) end
 end
 
 SlerneNotesViewer.tabs = { btnNotes, btnSettings }

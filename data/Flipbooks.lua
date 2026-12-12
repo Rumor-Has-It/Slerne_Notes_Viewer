@@ -26,6 +26,8 @@ SlerneNotesViewer.Flipbooks = {
               rows = 8, cols = 10, frames = 80, fps = 7.5, w = 448, h = 384 },
             { label = "Coiled Altar Ghosts",    file = "midnight_s2\\CoiledAltarGhosts.png",
               rows = 7, cols = 9,  frames = 62, fps = 7.5, w = 448, h = 342 },
+            { label = "Ula'tek P1",             file = "midnight_s2\\UlatekP1.png",
+              rows = 9, cols = 10, frames = 89, fps = 7.5, w = 448, h = 352 },
             { label = "Ula'tek Tethers",        file = "midnight_s2\\UlatekTethers.png",
               rows = 6, cols = 8,  frames = 47, fps = 7.5, w = 448, h = 416 },
             { label = "Ula'tek Soaks",          file = "midnight_s2\\UlatekSoaks.png",
